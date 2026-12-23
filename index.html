@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Silent Mode — One tap. Total silence.</title>
+<meta name="description" content="Silent Mode for Android: one tap silences ALL notifications, calls and alerts until you turn it back on. Per-app allowlist lets chosen apps through.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0b0b14; color: #e8e8f2; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; }
+  a { color: #00e5c7; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  header.hero { background: linear-gradient(160deg, #171728 0%, #241b4d 55%, #171728 100%); text-align: center; padding: 64px 20px 56px; border-bottom: 1px solid #2c2c4a; }
+  .logo { width: 128px; height: 128px; border-radius: 28px; box-shadow: 0 8px 32px rgba(123,47,247,.55); }
+  h1 { font-size: 3rem; margin: 20px 0 8px; letter-spacing: .5px; }
+  h1 span { color: #7b2ff7; }
+  .tagline { font-size: 1.35rem; color: #b9b9d6; margin-bottom: 28px; }
+  .btn { display: inline-block; background: #7b2ff7; color: #fff; font-size: 1.15rem; font-weight: 700; padding: 15px 36px; border-radius: 999px; text-decoration: none; box-shadow: 0 6px 24px rgba(123,47,247,.6); }
+  .btn:hover { background: #8f4bff; }
+  .note { margin-top: 14px; color: #9a9ab8; font-size: .95rem; }
+  section { padding: 48px 0; }
+  h2 { font-size: 1.7rem; margin-bottom: 20px; color: #fff; }
+  h2::after { content: ""; display: block; width: 56px; height: 4px; background: #00e5c7; border-radius: 2px; margin-top: 8px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .card { background: #171728; border: 1px solid #2c2c4a; border-radius: 16px; padding: 20px; }
+  .card h3 { font-size: 1.1rem; margin-bottom: 6px; color: #00e5c7; }
+  .card p { color: #c9c9de; font-size: .98rem; }
+  ol.steps { list-style: none; counter-reset: step; }
+  ol.steps li { counter-increment: step; background: #171728; border: 1px solid #2c2c4a; border-radius: 16px; padding: 18px 20px 18px 64px; margin-bottom: 12px; position: relative; }
+  ol.steps li::before { content: counter(step); position: absolute; left: 18px; top: 16px; width: 32px; height: 32px; border-radius: 50%; background: #7b2ff7; color: #fff; font-weight: 700; text-align: center; line-height: 32px; }
+  .faq-item { background: #171728; border: 1px solid #2c2c4a; border-radius: 16px; padding: 18px 20px; margin-bottom: 12px; }
+  .faq-item h3 { font-size: 1.05rem; margin-bottom: 4px; }
+  .faq-item p { color: #c9c9de; }
+  footer { text-align: center; padding: 32px 20px 40px; color: #9a9ab8; border-top: 1px solid #2c2c4a; font-size: .95rem; }
+  footer .moon { color: #7b2ff7; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="logo" src="./logo.png" alt="Silent Mode logo — a bell with a slash and a moon">
+    <h1>Silent <span>Mode</span></h1>
+    <p class="tagline">One tap. Total silence.</p>
+    <a class="btn" href="./SilentMode.apk" download>Download APK</a>
+    <p class="note">Free &bull; Android 8+ &bull; No account needed</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="features">
+  <h2>Features</h2>
+  <div class="features">
+    <div class="card">
+      <h3>One-tap silence</h3>
+      <p>Silence all notifications, calls and alerts with a single tap — until you turn it back on.</p>
+    </div>
+    <div class="card">
+      <h3>Per-app allowlist</h3>
+      <p>Choose apps that still come through. Their notifications appear silently while Silent Mode is on.</p>
+    </div>
+    <div class="card">
+      <h3>Full app scan</h3>
+      <p>See every installed app with its notification status, all in one list.</p>
+    </div>
+    <div class="card">
+      <h3>Blocked notification log</h3>
+      <p>Everything silenced while you were away is recorded, so you never miss what mattered.</p>
+    </div>
+    <div class="card">
+      <h3>Quick-settings tile</h3>
+      <p>Toggle Silent Mode straight from your quick settings, without opening the app.</p>
+    </div>
+    <div class="card">
+      <h3>Stays on after reboot</h3>
+      <p>Silent Mode survives a restart — it stays on until you switch it off.</p>
+    </div>
+  </div>
+</section>
+
+<section id="install">
+  <h2>How to install</h2>
+  <ol class="steps">
+    <li><strong>Download the APK</strong> — tap the Download APK button above.</li>
+    <li><strong>Allow install from unknown sources</strong> when your phone asks.</li>
+    <li><strong>Open the app and grant the 2 permissions it asks for</strong> — Do Not Disturb access and Notification access — then tap the big button.</li>
+  </ol>
+</section>
+
+<section id="faq">
+  <h2>FAQ</h2>
+  <div class="faq-item">
+    <h3>Does it block calls too?</h3>
+    <p>Yes, calls are silenced while Silent Mode is on.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Do alarms still ring?</h3>
+    <p>Yes, alarms always ring.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Which Android versions are supported?</h3>
+    <p>Android 8.0 and newer.</p>
+  </div>
+  <div class="faq-item">
+    <h3>Can I let one app through?</h3>
+    <p>Yes, tap Allow on that app; its notifications appear silently while Silent Mode is on.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p><span class="moon">&#9790;</span> Made for quiet time &bull; Silent Mode</p>
+</footer>
+
+</body>
+</html>
